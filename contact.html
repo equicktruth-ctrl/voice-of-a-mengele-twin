@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Contact · Voice of a Mengele Twin</title>
+  <meta name="description" content="Send a speaking inquiry for Sora. This draft opens the note in your email program.">
+  <meta name="theme-color" content="#faf7f2">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <noscript>
+    <style>
+      .nav-toggle { display: none !important; }
+      .site-nav { display: block !important; position: static !important; background: transparent; box-shadow: none; border: 0; padding: 0.25rem 0 0.75rem; }
+      .nav-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; }
+      .nav-links a { border-bottom: 0; padding: 0.25rem 0; }
+      .nav-bar { flex-wrap: wrap; }
+    </style>
+  </noscript>
+  <header class="site-header" id="top">
+    <div class="draft-banner">
+      <p>Draft for review</p>
+    </div>
+    <div class="nav-bar wrap">
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#3d5c49"/>
+        <g fill="none" stroke="#faf7f2" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round">
+          <polygon points="32,14 47.6,41 16.4,41"/>
+          <polygon points="32,50 16.4,23 47.6,23"/>
+        </g>
+      </svg>
+        <span class="logo-text">Voice of a Mengele Twin</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="story.html">Her Story</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="host.html">
+        <span class="cta-full">Host an Event</span>
+        <span class="cta-short">Host</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h1>Speaking inquiry</h1>
+        <p class="lede">For a rabbi or a host who would like to invite Sora. This draft does not store the note. It opens in your own email program.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Inquiry form">
+      <div class="wrap contact-grid">
+        <div class="form-card">
+          <form id="inquiry-form" action="mailto:devforge.cloudportal@gmail.com?subject=Speaking%20inquiry%20%E2%80%93%20Voice%20of%20a%20Mengele%20Twin" method="post" enctype="text/plain" novalidate>
+            <h2 id="form-heading">Send a note</h2>
+            <p>Share a little about the visit you have in mind. Choosing Send inquiry opens your email program with the note ready. Please send it from there.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+                <p class="field-error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="organization">Congregation or organization</label>
+                <input id="organization" name="organization" type="text" autocomplete="organization" required aria-describedby="organization-error">
+                <p class="field-error" id="organization-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="city">City / state</label>
+                <input id="city" name="city" type="text" autocomplete="address-level2" required aria-describedby="city-error" placeholder="City and state">
+                <p class="field-error" id="city-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="audience">Audience size</label>
+                <input id="audience" name="audience" type="text" required aria-describedby="audience-error" placeholder="About how many people">
+                <p class="field-error" id="audience-error" aria-live="polite"></p>
+              </div>
+              <div class="field span-2">
+                <label for="dates">Preferred dates</label>
+                <input id="dates" name="dates" type="text" required aria-describedby="dates-error" placeholder="A Sunday in March, or a range of dates">
+                <p class="field-error" id="dates-error" aria-live="polite"></p>
+              </div>
+              <div class="field span-2">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required maxlength="2500" aria-describedby="message-error" placeholder="A little about the evening you have in mind"></textarea>
+                <p class="field-error" id="message-error" aria-live="polite"></p>
+              </div>
+            </div>
+            <p class="fine-print">Please remember that Sora asks for the talk and the questions not to be recorded on video.</p>
+            <button class="btn btn-primary" type="submit">Send inquiry</button>
+          </form>
+          <div class="form-success" id="form-success" hidden>
+            <h2 id="success-heading" tabindex="-1">Your inquiry is ready to send</h2>
+            <p id="success-text"></p>
+            <button class="btn btn-secondary" id="form-reset" type="button">Edit the inquiry</button>
+          </div>
+        </div>
+        <aside class="contact-aside" aria-label="About this form">
+          <h2>What happens next</h2>
+          <p>Your note opens in the email program on your computer or phone. Please send it from that window. Nothing is stored on this website.</p>
+          <p>If nothing opens, ask the person who shared this draft with you to pass the note along.</p>
+          <p>A synagogue, a campus, a school, or a community center can write. It helps to include the dates you have in mind and about how many people you expect.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Voice of a Mengele Twin</p>
+        <p>A draft for the rabbis and hosts who are reading this with Sora.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="story.html">Her Story</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="host.html">Host an Event</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <p>&copy; <span id="year">2026</span> Voice of a Mengele Twin &middot; Draft for review</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
