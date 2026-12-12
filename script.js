@@ -57,7 +57,7 @@
   var resetBtn = document.getElementById("form-reset");
 
   // Later, swap this mailto submit for a form service with spam protection.
-  var inquiryAddress = "devforge.cloudportal@gmail.com";
+  var inquiryAddress = "havera100542@gmail.com";
   var inquirySubject = "Speaking inquiry \u2013 Voice of a Mengele Twin";
 
   var rules = [
