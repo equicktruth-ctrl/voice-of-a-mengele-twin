@@ -117,10 +117,10 @@
 
     if (href.length > 1900) {
       successHeading.textContent = "Please shorten the message";
-      successText.textContent = "That note is a little too long to open in an email link. Please take out a few lines and choose Send inquiry again.";
+      successText.textContent = "That note is a little too long to open in an email link. Please take out a few lines and choose Write to me again.";
     } else {
-      successHeading.textContent = "Your inquiry is ready to send";
-      successText.textContent = "Your email program should have opened with this inquiry. Please send the message from that window so it goes out. If nothing opened, ask the person who shared this draft with you to pass the note along.";
+      successHeading.textContent = "Your note is ready to send";
+      successText.textContent = "Your email program should have opened with this note. Please send it from that window. If nothing opened, the note is still here and you can try again.";
       window.location.href = href;
     }
 
