@@ -690,6 +690,19 @@ h3 {
   font-size: 1.4rem;
 }
 
+.flyer-link {
+  display: block;
+  width: min(100%, 20rem);
+  margin-top: 0.9rem;
+}
+
+.flyer-link img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.7rem;
+  border: 1px solid var(--line);
+}
+
 .note-block {
   margin-top: 1.15rem;
 }
