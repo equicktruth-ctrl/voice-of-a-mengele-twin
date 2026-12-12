@@ -628,6 +628,35 @@ h3 {
   line-height: 1.5;
 }
 
+.letter-list {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  max-width: 46rem;
+}
+
+.letter-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.4rem 1.2rem 1.65rem;
+}
+
+.letter-card blockquote {
+  font-size: 1.1875rem;
+  line-height: 1.7;
+}
+
+.letter-card blockquote p + p {
+  margin-top: 1rem;
+}
+
+.letter-card .quote-meta {
+  color: var(--sage-deep);
+  border-top: 1px solid var(--line);
+  padding-top: 0.85rem;
+}
+
 .bracket {
   background: rgba(107, 142, 120, 0.22);
   border-radius: 0.3rem;

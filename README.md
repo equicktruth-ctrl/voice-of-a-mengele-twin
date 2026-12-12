@@ -41,7 +41,7 @@ Anything in square brackets is still open. On the site those blanks say [to come
 
 - **My Story:** [Childhood before the war], [Liberation and after], [Life in America], [Why I speak].
 - **Talks:** the length of a talk, campuses and communities in Virginia and Colorado, and testimony videos. The page says talks are not to be recorded. A video belongs here only with permission.
-- **Testimonials:** words from students and other people who heard her. Every card is empty. Use a first name or an initial only, plus audience member or student, and the event or city and year. Do not add full names or organizations unless that person has asked to be named. Do not write a quotation until the real words are in hand.
+- **Testimonials:** letters from a teacher and from students who heard her, typed as they wrote them. Credits use a first name, a grade when one was given, and the school visit in Longmeadow. Do not add last names.
 - **Invite me to speak:** travel, accommodation, honorarium, and the speaker-kit files (a short bio, a long bio, a high-resolution photo, and a sample flyer). The short bio and the long bio are already on that page as text, with brackets where more is needed.
 
 ## Photos
